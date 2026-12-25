@@ -1,0 +1,114 @@
+{
+  "cpa": {
+    "0": {
+      "params": {
+        "k": 4.051964314994026,
+        "cpa_step": 0.01233336086451022
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 252.95,
+      "pooled_cpa": 3.9533504645186794,
+      "sd_purchases": 13.562622786249909,
+      "spend_fraction": 1.0,
+      "violations": 0
+    },
+    "6": {
+      "params": {
+        "k": 4.051964314994026,
+        "cpa_step": 0.01233336086451022
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 235.05,
+      "pooled_cpa": 4.254413954477771,
+      "sd_purchases": 19.04696411781319,
+      "spend_fraction": 1.0,
+      "violations": 0
+    },
+    "12": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 234,
+      "pooled_cpa": 4.273504273504273,
+      "sd_purchases": 16.58153697402785,
+      "spend_fraction": 1.0,
+      "violations": 0
+    },
+    "24": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 253.6,
+      "pooled_cpa": 3.943217665615142,
+      "sd_purchases": 15.58811963272705,
+      "spend_fraction": 1.0,
+      "violations": 0
+    }
+  },
+  "cpa_pacing": {
+    "0": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 426.65,
+      "pooled_cpa": 2.3438415563107933,
+      "sd_purchases": 22.978880463774146,
+      "spend_fraction": 1.0,
+      "violations": 0
+    },
+    "6": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 419.65,
+      "pooled_cpa": 2.3829381627546766,
+      "sd_purchases": 26.38236053442567,
+      "spend_fraction": 1.0,
+      "violations": 0
+    },
+    "12": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 421.7,
+      "pooled_cpa": 2.3713540431586435,
+      "sd_purchases": 25.414666300345058,
+      "spend_fraction": 1.0,
+      "violations": 0
+    },
+    "24": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "campaigns": 20,
+      "feasible": true,
+      "mean_purchases": 426.45,
+      "pooled_cpa": 2.3099694855894706,
+      "sd_purchases": 28.44657966675154,
+      "spend_fraction": 0.9850864871296297,
+      "violations": 0
+    }
+  }
+}

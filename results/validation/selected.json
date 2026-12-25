@@ -1,0 +1,26 @@
+{
+  "constant": {
+    "params": {
+      "bid": 0.03141987301700124
+    },
+    "campaigns": 20,
+    "feasible": true,
+    "mean_purchases": 396.8,
+    "pooled_cpa": 2.092319658838698,
+    "total_purchases": 7936,
+    "total_spend": 16604.648812543906,
+    "violations": 0
+  },
+  "linear": {
+    "params": {
+      "k": 2.2625963276026044
+    },
+    "campaigns": 20,
+    "feasible": true,
+    "mean_purchases": 438.85,
+    "pooled_cpa": 2.278682921271505,
+    "total_purchases": 8777,
+    "total_spend": 20000.0,
+    "violations": 0
+  }
+}

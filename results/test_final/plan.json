@@ -1,0 +1,104 @@
+{
+  "purpose": "Итоговое парное сравнение; параметры выбраны на validation",
+  "budget": 1000.0,
+  "target_cpa": 5.0,
+  "hours": 168,
+  "auctions_per_hour": 1000,
+  "seed_split": "test 2000–2039",
+  "methods": {
+    "cpa": {
+      "params": {
+        "k": 4.051964314994026,
+        "cpa_step": 0.01233336086451022
+      },
+      "chosen_wait": 6
+    },
+    "cpa_pacing": {
+      "params": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "chosen_wait": 24
+    }
+  },
+  "tuned_windows": {
+    "cpa": {
+      "0": {
+        "k": 4.051964314994026,
+        "cpa_step": 0.01233336086451022
+      },
+      "6": {
+        "k": 4.051964314994026,
+        "cpa_step": 0.01233336086451022
+      },
+      "12": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277
+      },
+      "24": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277
+      }
+    },
+    "cpa_pacing": {
+      "0": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "6": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "12": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      },
+      "24": {
+        "k": 2.3943975151157537,
+        "cpa_step": 0.029886771260036277,
+        "pacing_step": 0.18058320855924978
+      }
+    }
+  },
+  "baselines": {
+    "constant": {
+      "bid": 0.03141987301700124
+    },
+    "linear": {
+      "k": 2.2625963276026044
+    }
+  },
+  "scenarios": [
+    {
+      "name": "мгновенная регистрация",
+      "mean_delay": 0.0,
+      "shift_multiplier": 1.0
+    },
+    {
+      "name": "задержка 6 ч",
+      "mean_delay": 6.0,
+      "shift_multiplier": 1.0
+    },
+    {
+      "name": "задержка 24 ч",
+      "mean_delay": 24.0,
+      "shift_multiplier": 1.0
+    },
+    {
+      "name": "задержка 6 ч и падение конверсии",
+      "mean_delay": 6.0,
+      "shift_multiplier": 0.5
+    }
+  ],
+  "shift_definition": "Во второй половине вероятность покупки падает вдвое, прогноз не меняется.",
+  "selection": "Все параметры и окна выбраны на validation при задержке 6 часов.",
+  "validation_sha256": {
+    "results/validation/selected.json": "3f0dc925dd76765448805c9e75321e5a17f1943e85a341fbbaf65cda961e8675",
+    "results/paired_validation/selected.json": "5f22667c5740b628325525738be4e7f2f826ea8d6ef733f550e63a8c581ce66c",
+    "results/window_validation/selected.json": "4635c2002909ea0da6c09e1d7dead02302f0c2fa90a4dd27899d0b13bca90472"
+  }
+}
